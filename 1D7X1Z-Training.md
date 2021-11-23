@@ -9,6 +9,8 @@
 - SQL/NoSQL
 - JavaScript Frameworks (Angular/React)
 
+# Training
+
 ## 3-level/Initial Skills Training (Basic tradesman)
 * Initial Qualification training
 * Stan/eval
