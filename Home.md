@@ -2,7 +2,7 @@ CMSgt Cordero (the 1D7 CFM) is asking for a white paper on what the ideal state 
 
 Please feel free to reach out to me with any questions!
 
-v/r,
-ROB WALKER, MSgt, USAF
-1D7X1Z Learning Program Manager
+v/r,<br />
+ROB WALKER, MSgt, USAF<br />
+1D7X1Z Learning Program Manager<br />
 Keesler AFB, MS
