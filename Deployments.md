@@ -1,0 +1,1 @@
+What should our deployment cycle look like?  An early example is Puckboard, where a team went to the 'Died as part of DIUx to develop a sortie scheduler.  These deployments can either be in-place or forward.
