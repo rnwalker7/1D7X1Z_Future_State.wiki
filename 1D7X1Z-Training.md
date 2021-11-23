@@ -15,6 +15,7 @@
 - JavaScript Frameworks (Angular/React)
 - C++
 - Assembly
+- Big Data Analysis (Big Data Platform, ELICSAR)
 
 # Training
 
