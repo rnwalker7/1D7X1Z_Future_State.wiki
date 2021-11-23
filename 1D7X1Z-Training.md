@@ -8,6 +8,8 @@
 - Python
 - SQL/NoSQL
 - JavaScript Frameworks (Angular/React)
+- C++
+- Assembly
 
 # Training
 
