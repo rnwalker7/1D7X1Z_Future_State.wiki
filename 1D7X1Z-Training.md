@@ -8,3 +8,18 @@
 - Python
 - SQL/NoSQL
 - JavaScript Frameworks (Angular/React)
+
+## 3-level/Initial Skills Training (Basic tradesman)
+* Initial Qualification training
+* Stan/eval
+* Functional level coding
+
+## 5-level (Senior tradesman)
+* Advanced Qualification training
+* Stan/eval
+* System level coding
+
+## 7-level (Master tradesman)
+* Primarily people/organizational knowledge and skills
+* Process management
+* Large systems engineering and integration
