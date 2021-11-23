@@ -19,3 +19,5 @@ A software development group (CDG) with 3 aligned software development squadrons
 # MSgt Pearson vision
 
 Legacy software maintenance, software testing, and general software development is left to contracting.  1D7X1Z are used for operational rapid development.  Our value is in our ability to maneuver as a force.  Maneuverability in the software development framework is our flexibility to deviate from design specifications, and from project to project.  I see our future as Operational Cyber Developers.  We'll bring rapid capabilities to an ever emerging battlespace and equip Commanders and operators with tools at the same or faster pace than the changing environment.
+
+I want to align blue-suiter programmers toward operational missions.  No longer aligned to administration, in-garrison projects, or service-related issues.  We should be aligned to JTF Commanders, COCOM Commanders, and the warfighter.  What tools can be bring to Air, Space, and Cyberspace today that increases the lethality of the force?
